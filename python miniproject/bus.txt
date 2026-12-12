@@ -1,0 +1,71 @@
+
+101,Tirupati,Renigunta,09:00 AM,Ordinary,50,15,20
+102,Tirupati,Chennai,10:00 AM,Express,45,150,180
+103,Tirupati,Bangalore,11:00 AM,Super Luxury,40,250,350
+104,Tirupati,Nellore,12:00 PM,Ordinary,50,120,140
+105,Tirupati,Kadapa,01:00 PM,Express,45,110,130
+106,Tirupati,Chittoor,02:00 PM,Ordinary,50,65,70
+107,Tirupati,Hyderabad,03:00 PM,Super Luxury,40,550,650
+108,Tirupati,Vijayawada,04:00 PM,Express,45,400,450
+109,Tirupati,Srikalahasti,05:00 PM,Ordinary,50,40,50
+110,Tirupati,Puttur,06:00 PM,Ordinary,50,35,40
+111,Renigunta,Tirupati,07:00 AM,Ordinary,50,15,20
+112,Tirupati,Madanapalle,08:00 AM,Express,45,120,140
+113,Tirupati,Chennai,09:00 AM,Ordinary,50,150,160
+114,Tirupati,Kurnool,10:00 AM,Express,45,300,350
+115,Tirupati,Anantapur,11:00 AM,Super Luxury,40,220,280
+116,Tirupati,Proddatur,12:00 PM,Ordinary,50,180,200
+117,Tirupati,Chandragiri,01:00 PM,Ordinary,50,25,30
+118,Tirupati,Pakala,02:00 PM,Express,45,45,55
+119,Tirupati,Piler,03:00 PM,Ordinary,50,75,85
+120,Tirupati,Chennai,04:00 PM,Super Luxury,40,150,220
+121,Tirupati,Nagari,05:00 PM,Ordinary,50,60,70
+122,Tirupati,Palamaner,06:00 PM,Express,45,110,130
+123,Tirupati,Chittoor,07:00 AM,Ordinary,50,65,70
+124,Tirupati,Bangalore,08:00 AM,Express,45,250,300
+125,Tirupati,Nellore,09:00 AM,Super Luxury,40,120,170
+126,Tirupati,Kadapa,10:00 AM,Ordinary,50,110,120
+127,Tirupati,Vijayawada,11:00 AM,Express,45,400,450
+128,Tirupati,Hyderabad,12:00 PM,Super Luxury,40,550,650
+129,Tirupati,Renigunta,01:00 PM,Ordinary,50,15,20
+130,Tirupati,Puttur,02:00 PM,Express,45,35,45
+131,Tirupati,Srikalahasti,03:00 PM,Ordinary,50,40,50
+132,Tirupati,Madanapalle,04:00 PM,Express,45,120,140
+133,Tirupati,Chennai,05:00 PM,Ordinary,50,150,160
+134,Tirupati,Kurnool,06:00 PM,Express,45,300,350
+135,Tirupati,Anantapur,07:00 AM,Super Luxury,40,220,280
+136,Tirupati,Proddatur,08:00 AM,Ordinary,50,180,200
+137,Tirupati,Chandragiri,09:00 AM,Ordinary,50,25,30
+138,Tirupati,Pakala,10:00 AM,Express,45,45,55
+139,Tirupati,Piler,11:00 AM,Ordinary,50,75,85
+140,Tirupati,Nagari,12:00 PM,Express,45,60,75
+141,Tirupati,Palamaner,01:00 PM,Ordinary,50,110,120
+142,Tirupati,Chittoor,02:00 PM,Express,45,65,80
+143,Tirupati,Bangalore,03:00 PM,Super Luxury,40,250,350
+144,Tirupati,Nellore,04:00 PM,Ordinary,50,120,140
+145,Tirupati,Kadapa,05:00 PM,Express,45,110,130
+146,Tirupati,Vijayawada,06:00 PM,Super Luxury,40,400,500
+147,Tirupati,Hyderabad,07:00 AM,Express,45,550,600
+148,Tirupati,Renigunta,08:00 AM,Ordinary,50,15,20
+149,Tirupati,Puttur,09:00 AM,Ordinary,50,35,40
+150,Tirupati,Srikalahasti,10:00 AM,Express,45,40,55
+151,Tirupati,Madanapalle,11:00 AM,Ordinary,50,120,130
+152,Tirupati,Chennai,12:00 PM,Super Luxury,40,150,220
+153,Tirupati,Kurnool,01:00 PM,Ordinary,50,300,320
+154,Tirupati,Anantapur,02:00 PM,Express,45,220,250
+155,Tirupati,Proddatur,03:00 PM,Ordinary,50,180,200
+156,Tirupati,Chandragiri,04:00 PM,Express,45,25,35
+157,Tirupati,Pakala,05:00 PM,Ordinary,50,45,50
+158,Tirupati,Piler,06:00 PM,Express,45,75,90
+159,Tirupati,Nagari,07:00 AM,Ordinary,50,60,70
+160,Tirupati,Palamaner,08:00 AM,Super Luxury,40,110,150
+161,Tirupati,Chittoor,09:00 AM,Ordinary,50,65,70
+162,Tirupati,Bangalore,10:00 AM,Express,45,250,300
+163,Tirupati,Nellore,11:00 AM,Ordinary,50,120,140
+164,Tirupati,Kadapa,12:00 PM,Super Luxury,40,110,160
+165,Tirupati,Vijayawada,01:00 PM,Express,45,400,450
+166,Tirupati,Hyderabad,02:00 PM,Ordinary,50,550,580
+167,Tirupati,Renigunta,03:00 PM,Express,45,15,25
+168,Tirupati,Puttur,04:00 PM,Ordinary,50,35,40
+169,Tirupati,Srikalahasti,05:00 PM,Express,45,40,55
+170,Tirupati,Madanapalle,06:00 PM,Ordinary,50,120,130
